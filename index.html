@@ -3,507 +3,214 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CapirAI Studio | AI training for teams who don't work in tech</title>
-<meta name="description" content="AI workshops for HR teams, councils and charities, in English or Italian. At your office in London or online. Half a day for up to 15 people is £1,450.">
+<title>AI workshops for non-technical teams | CapirAI Studio</title>
+<meta name="description" content="Half-day AI workshops for teams who already use ChatGPT or Copilot at work, on your own documents and in your own tool. English or Italian, London or online.">
 <meta name="theme-color" content="#0a0d0c">
 <link rel="canonical" href="https://capiraistudio.com/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" hreflang="en-GB" href="https://capiraistudio.com/">
+<link rel="alternate" hreflang="it-IT" href="https://capiraistudio.com/it/">
+<link rel="alternate" hreflang="x-default" href="https://capiraistudio.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CapirAI Studio">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="it_IT">
 <meta property="og:url" content="https://capiraistudio.com/">
-<meta property="og:title" content="CapirAI Studio | AI training for teams who don't work in tech">
-<meta property="og:description" content="AI workshops for HR teams, councils and charities, in English or Italian. At your office in London or online.">
+<meta property="og:title" content="AI workshops for non-technical teams | CapirAI Studio">
+<meta property="og:description" content="Half-day AI workshops for teams who already use ChatGPT or Copilot at work, on your own documents and in your own tool. English or Italian, London or online.">
 <meta property="og:image" content="https://capiraistudio.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="CapirAI Studio: AI training for teams who don't work in tech">
+<meta property="og:image:alt" content="CapirAI Studio: AI workshops for non-technical teams">
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.classList.add('js');</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<!--
-  HOW TO EDIT THIS FILE
-  - Everything you need to fill in before going live is marked class="todo".
-    Search the file for "todo" to find each one.
-  - Colours, fonts and spacing are the tokens in :root just below.
-  - Each section has its own layout, but they share one type scale (--t-*),
-    one font (Instrument Sans) and the colour tokens.
-  - Courses: the situation buttons are tabs. Each course is an <article>
-    with the id the tab points to. Without JavaScript every course shows.
-  - The Writing section is commented out until the first article exists.
-  - Never use text-transform on headings: it would also change "AI" and "I".
--->
-<style>
-:root{
-  /* colour (unchanged) */
-  --black:#0a0d0c;      /* hero */
-  --mint:#35e39b;       /* ticker, particles, accents on dark. never text on light */
-  --pine:#0e2a2b;       /* dark sections and panels */
-  --mint-pale:#e4f3ec;
-  --paper:#f7f7f2;
-  --sand:#f3eadb;
-  --cream:#fbf5ec;      /* contact and footer: the warm end of the page */
-  --ink:#15201f;        /* body text on light */
-  --muted:#4a5755;      /* secondary text (6.3:1 or better on every light background) */
-  --teal:#0b6656;       /* links and small labels on light */
-  --on-dark:#f2f7f4;
-  --on-dark-2:#b9ccc6;
-  --hero-grey:#a6afac;
-
-  /* type: one family, one scale for every section */
-  --font:'Instrument Sans',system-ui,sans-serif;
-  --t-h1:clamp(2rem,1.2rem + 3.2vw,3.75rem);
-  --t-h2:clamp(2rem,1.4rem + 2.4vw,3.25rem);
-  --t-h3:clamp(1.25rem,1.1rem + .6vw,1.5rem);
-  --t-lead:clamp(1.1875rem,1.1rem + .4vw,1.375rem);
-  --t-body:1.0625rem;
-  --t-small:.9375rem;
-
-  /* spacing scale: 4 8 16 24 32 48 64 96 128 */
-  --s1:.25rem;--s2:.5rem;--s3:1rem;--s4:1.5rem;--s5:2rem;--s6:3rem;--s7:4rem;--s8:6rem;--s9:8rem;
-  --gutter:clamp(1rem,4vw,1.5rem);
-  --max:72rem;
-  --r:1.25rem;
-
-  /* motion */
-  --quick:.15s;--move:.2s;--ease:cubic-bezier(.2,.7,.2,1);
-
-  /* defaults for light sections (overridden per section) */
-  --bg:var(--paper);--fg:var(--ink);--fg2:var(--muted);--link:var(--teal);--accent:var(--teal);
-  --focus:var(--pine);--btn-bg:var(--pine);--btn-fg:var(--mint);
-  interpolate-size:allow-keywords;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:var(--s4);-webkit-text-size-adjust:100%}
-body{font-family:var(--font);font-size:var(--t-body);line-height:1.6;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased}
-img{max-width:100%;height:auto;display:block}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
-
-h1,h2,h3{font-weight:500;letter-spacing:-.025em;line-height:1.1;color:var(--fg);text-wrap:balance}
-h1{font-size:var(--t-h1);font-weight:600}
-h2{font-size:var(--t-h2)}
-h3{font-size:var(--t-h3);line-height:1.25;letter-spacing:-.015em}
-p,li,dd{max-width:42rem}
-.lead{font-size:var(--t-lead);line-height:1.5}
-.small{font-size:var(--t-small)}
-.eyebrow{font-size:var(--t-small);font-weight:600;color:var(--accent)}
-.muted{color:var(--fg2)}
-
-a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;transition:text-decoration-thickness var(--quick) var(--ease)}
-a:hover,a:focus-visible{text-decoration-thickness:3px}
-:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:2px}
-
-.btn{display:inline-flex;align-items:center;gap:var(--s2);min-height:3rem;padding:.7rem 1.4rem;border-radius:3rem;
-  background:var(--btn-bg);color:var(--btn-fg);font-weight:600;font-size:1rem;text-decoration:none;white-space:nowrap}
-.btn:hover,.btn:focus-visible{text-decoration:underline;text-decoration-thickness:2px}
-.btn .arr{transition:transform var(--move) var(--ease)}
-.btn:hover .arr,.btn:focus-visible .arr{transform:translateX(4px)}
-
-.skip{position:absolute;left:var(--s3);top:-10rem;z-index:50;background:var(--mint);color:var(--black);padding:var(--s2) var(--s3);font-weight:700}
-.skip:focus{top:var(--s3)}
-
-/* reviewer marks: remove each one when the real content is in */
-.todo{background:transparent;color:inherit;outline:2px dashed currentColor;outline-offset:2px;padding:0 .25em;font-weight:700}
-
-/* ================= HERO (lifted from the original site) ================= */
-.hero{min-height:100svh;min-height:max(100svh,32rem);position:relative;overflow:hidden;background:var(--black);
-  display:flex;flex-direction:column;--fg:var(--on-dark);--link:var(--mint);--focus:var(--mint)}
-#stage{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1;cursor:crosshair}
-.nav{position:relative;z-index:3}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:4.4rem;color:#fff}
-.brand{font-weight:700;font-size:1.125rem;letter-spacing:-.04em;color:#fff;text-decoration:none}
-.brand b{color:var(--mint)}
-.navlinks{display:flex;align-items:center;gap:var(--s4);list-style:none;font-size:1rem}
-.navlinks a{color:var(--on-dark);text-decoration-color:transparent}
-.navlinks a:hover,.navlinks a:focus-visible{text-decoration-color:currentColor}
-.navlinks .btn{--btn-bg:var(--mint);--btn-fg:var(--black);color:var(--btn-fg);min-height:2.75rem;padding:.5rem 1.1rem}
-.navlinks .menu{display:none}
-@media (max-width:48rem){
-  .navlinks li:not(.keep){display:none}
-  .navlinks .menu{display:list-item;list-style:none}
-}
-.statictitle{position:relative;z-index:2;flex:1;display:flex;align-items:center;color:#fff;
-  font-size:clamp(3rem,12vw,9rem);font-weight:700;letter-spacing:-.06em;line-height:1}
-.js .statictitle{visibility:hidden}
-html:not(.js) #stage{display:none}
-.heroui{position:relative;z-index:3;margin-top:auto;padding:var(--s7) 0 var(--s6);pointer-events:none;
-  background:linear-gradient(to bottom,rgba(10,13,12,0),rgba(10,13,12,.85) 45%)}
-.heroui .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s5);flex-wrap:wrap}
-.heroui h1{max-width:18ch;color:#fff}
-.heroui p{margin-top:var(--s3);max-width:34ch;color:var(--hero-grey);font-size:var(--t-lead)}
-.heroui .txt,.heroui .btn{opacity:0;animation:fade 1.2s ease 1.4s forwards}
-.heroui .btn{pointer-events:auto;--btn-bg:var(--mint);--btn-fg:var(--black);animation-delay:1.6s}
-@keyframes fade{to{opacity:1}}
-
-/* ================= TICKER (lifted from the original site) ================= */
-.tick{display:flex;align-items:center;background:var(--mint);color:var(--black);position:relative;z-index:5;--focus:var(--black)}
-.tick__win{flex:1;overflow:hidden;white-space:nowrap;padding:.85rem 0}
-.tick__t{display:inline-flex;animation:run 28s linear infinite;will-change:transform}
-.tick__set{display:inline-flex;gap:2.2rem;padding-right:2.2rem;list-style:none}
-.tick__set li{font-size:1rem;font-weight:600;max-width:none}
-.tick__set li::after{content:"·";content:"·" / "";margin-left:2.2rem}
-.tick.paused .tick__t{animation-play-state:paused}
-.tick__btn{display:none;flex:none;margin:0 var(--gutter) 0 var(--s3);min-height:2.25rem;padding:0 var(--s3);border:2px solid var(--black);border-radius:2rem;
-  background:var(--mint);color:var(--black);font:600 .9375rem/1 var(--font);cursor:pointer}
-.tick__btn:hover{background:var(--black);color:var(--mint)}
-.js .tick__btn{display:inline-block}
-@keyframes run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-/* ================= SECTIONS ================= */
-.sec{background:var(--bg);color:var(--fg);padding:clamp(4rem,9vw,7rem) 0}
-.s-pine{--bg:var(--pine);--fg:var(--on-dark);--fg2:var(--on-dark-2);--link:var(--mint);--accent:var(--mint);--focus:var(--mint);--btn-bg:var(--mint);--btn-fg:var(--black)}
-.s-mint{--bg:var(--mint-pale)}
-.s-paper{--bg:var(--paper)}
-.s-sand{--bg:var(--sand)}
-.s-cream{--bg:var(--cream)}
-.head{max-width:46rem}
-.head > * + *{margin-top:var(--s3)}
-
-/* free taster: a mint ticket */
-.taster{padding-bottom:0}
-.ticket{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);background:var(--mint);color:var(--black);border-radius:var(--r);overflow:hidden;
-  --fg:var(--black);--focus:var(--black);--accent:var(--black)}
-.ticket .main,.ticket .stub{padding:clamp(1.5rem,4vw,3rem)}
-.ticket .main > * + *{margin-top:var(--s3)}
-.ticket .stub{border-left:3px dashed rgba(10,13,12,.4);display:flex;flex-direction:column;justify-content:center;gap:var(--s4)}
-.ticket .tags{list-style:none;display:flex;flex-wrap:wrap;gap:var(--s2)}
-.ticket .tags li{border:1.5px solid var(--black);border-radius:2rem;padding:.15rem .8rem;font-weight:600;font-size:var(--t-small)}
-.ticket .btn{--btn-bg:var(--black);--btn-fg:var(--mint);align-self:flex-start}
-@media (max-width:52rem){.ticket{grid-template-columns:1fr}.ticket .stub{border-left:0;border-top:3px dashed rgba(10,13,12,.4)}}
-
-/* what I do: statement left, four tiles right */
-.what{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--s6) var(--s7);align-items:center}
-.tiles{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:var(--s5) var(--s5)}
-.tiles li::before{content:"";display:block;width:2rem;height:3px;border-radius:2px;background:var(--mint);margin-bottom:var(--s3)}
-.tiles h3{font-size:var(--t-body);font-weight:600;letter-spacing:0;color:var(--mint)}
-.tiles p{margin-top:var(--s1);color:var(--on-dark-2)}
-@media (max-width:60rem){.what{grid-template-columns:1fr}}
-@media (max-width:30rem){.tiles{grid-template-columns:1fr}}
-
-/* courses: choose a situation, see the course that fits */
-.chooser{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:var(--s5);margin-top:var(--s6);align-items:stretch}
-.js .panels{display:flex;flex-direction:column}
-.js .course{display:flex;flex-direction:column;flex:1}
-.js .course .spec{margin-top:auto}
-.js .course + .course{margin-top:0}
-.situations{display:flex;flex-direction:column;gap:var(--s2)}
-.situation{font:inherit;font-size:var(--t-body);font-weight:500;line-height:1.4;text-align:left;color:var(--ink);background:rgba(14,42,43,.06);
-  border:0;border-radius:1rem;padding:var(--s3) 1.25rem;cursor:pointer;transition:background var(--quick) var(--ease)}
-.situation:hover{background:rgba(14,42,43,.12)}
-.situation[aria-selected=true]{background:var(--pine);color:var(--on-dark)}
-.course{background:#fff;border-radius:var(--r);overflow:hidden;scroll-margin-top:var(--s4)}
-.course + .course{margin-top:var(--s4)}
-.js .course[hidden]{display:none}
-html:not(.js) .course[hidden]{display:block}   /* without JavaScript, every course shows */
-.course .txt{padding:clamp(1.5rem,3vw,2rem)}
-.course .txt > * + *{margin-top:var(--s3)}
-.course .n{font-size:var(--t-small);font-weight:600;color:var(--teal)}
-.course .n + h3{margin-top:var(--s1)}
-.course .for{font-size:var(--t-small);color:var(--muted)}
-.course .for b{color:var(--ink)}
-.course .if{font-style:italic;color:var(--muted)}
-.js .course .if{display:none}   /* the situation shows on the tab instead */
-.spec{background:var(--pine);color:var(--on-dark);padding:var(--s4) clamp(1.5rem,3vw,2rem);display:flex;flex-wrap:wrap;gap:var(--s3) var(--s5);align-items:center;justify-content:space-between;--focus:var(--mint)}
-.spec ul{list-style:none;display:flex;flex-wrap:wrap;gap:var(--s2)}
-.spec li{border:1px solid rgba(242,247,244,.35);border-radius:2rem;padding:.15rem .75rem;font-size:var(--t-small)}
-.spec .btn{--btn-bg:var(--mint);--btn-fg:var(--black)}
-html:not(.js) .situations{display:none}
-html:not(.js) .chooser{grid-template-columns:1fr}
-@media (max-width:60rem){
-  .chooser{grid-template-columns:1fr;gap:var(--s4)}
-  .situations{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:var(--s2)}
-  .situation{flex:0 0 min(18rem,80%);scroll-snap-align:start}
-}
-
-/* how I work: steps on a line, then prices and the founding offer */
-.steps{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:var(--s6);position:relative;counter-reset:step}
-.steps::before{content:"";position:absolute;top:1.125rem;left:1.125rem;right:12%;height:2px;background:var(--pine);opacity:.2}
-.steps li{counter-increment:step;padding-right:var(--s4);position:relative}
-.steps li::before{content:counter(step);position:relative;display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:50%;
-  background:var(--pine);color:var(--mint);font-weight:600;font-size:var(--t-small);margin-bottom:var(--s3)}
-.steps h3{font-size:var(--t-body);font-weight:600;letter-spacing:0}
-.steps p{margin-top:var(--s1);font-size:var(--t-small);color:var(--muted)}
-.room{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;margin-top:var(--s6)}
-.room h3{font-size:var(--t-body);font-weight:600;letter-spacing:0;margin-right:var(--s2)}
-.room ul{list-style:none;display:contents}
-.room li{background:#fff;border-radius:2rem;padding:.3rem .85rem;font-size:var(--t-small)}
-.money{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:var(--s3);margin-top:var(--s6)}
-.prices{background:var(--pine);color:var(--on-dark);border-radius:var(--r);padding:clamp(1.5rem,3vw,2rem);scroll-margin-top:var(--s4)}
-.prices h3{font-size:var(--t-body);font-weight:600;letter-spacing:0;color:var(--mint)}
-.prices dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);margin-top:var(--s4)}
-.prices dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
-.prices dd{font-size:2rem;font-weight:500;letter-spacing:-.03em;line-height:1.1;color:#fff}
-.prices dt{margin-top:var(--s1);font-size:var(--t-small);color:var(--on-dark-2)}
-.prices .note{margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid rgba(242,247,244,.15);font-size:var(--t-small);color:var(--on-dark-2)}
-.prices .note + .note{border:0;padding:0;margin-top:var(--s2)}
-.founding{background:var(--mint);color:var(--black);border-radius:var(--r);padding:clamp(1.5rem,3vw,2rem);display:flex;flex-direction:column;gap:var(--s3);--focus:var(--black);--fg:var(--black)}
-.founding h3{font-weight:600}
-.founding p{font-size:var(--t-small)}
-.founding .btn{--btn-bg:var(--black);--btn-fg:var(--mint);margin-top:auto;align-self:flex-start}
-@media (max-width:60rem){
-  .steps{grid-template-columns:1fr;gap:var(--s4)}
-  .steps::before{top:1rem;bottom:1rem;left:1.125rem;right:auto;width:2px;height:auto}
-  .steps li{display:grid;grid-template-columns:2.25rem 1fr;gap:0 var(--s3);padding:0}
-  .steps li::before{grid-row:span 2;margin:0}
-  .money{grid-template-columns:1fr}
-}
-@media (max-width:36rem){.prices dl{grid-template-columns:1fr}}
-
-/* about: portrait and story, then credentials as cards */
-.about{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:var(--s5) var(--s6);margin-top:var(--s6);align-items:start}
-.portrait{width:100%;border-radius:var(--r)}
-.story > * + *{margin-top:var(--s3)}
-.story h3{margin-top:var(--s5)}
-.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3);margin-top:var(--s6)}
-.cred{background:#fff;border-radius:var(--r);padding:var(--s4)}
-.cred.tall{grid-row:span 3}
-.cred h3{font-size:var(--t-small);font-weight:600;letter-spacing:0;color:var(--teal)}
-.cred > :not(h3){margin-top:var(--s2);font-size:var(--t-small)}
-.cred ul{padding-left:1.1rem}
-.cred li + li{margin-top:var(--s2)}
-@media (max-width:52rem){.about,.creds{grid-template-columns:1fr}.portrait{max-width:14rem}.cred.tall{grid-row:auto}}
-
-/* questions: heading left, answers right */
-.qa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:var(--s5) var(--s6);align-items:start}
-@media (min-width:60.01rem) and (min-height:40rem){.qa .head{position:sticky;top:var(--s5)}}
-.faq{list-style:none;display:grid;gap:var(--s2)}
-.faq li{background:#fff;border-radius:1rem;padding:var(--s2) var(--s4)}
-details > summary{display:flex;align-items:flex-start;gap:var(--s3);min-height:2.75rem;padding:.6rem 0;cursor:pointer;list-style:none}
-details > summary::-webkit-details-marker{display:none}
-details > summary::before{content:"";flex:none;width:.55em;height:.55em;margin-top:.55em;border-right:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg);transition:transform var(--move) var(--ease)}
-details[open] > summary::before{transform:rotate(45deg) translate(-2px,-2px)}
-details > :not(summary){padding:0 0 var(--s3) calc(.55em + var(--s3) + 2px)}
-@supports selector(::details-content){
-  details::details-content{block-size:0;overflow:hidden;transition:block-size var(--move) var(--ease),content-visibility var(--move) allow-discrete}
-  details[open]::details-content{block-size:auto}
-}
-.faq h3{font-size:var(--t-body);font-weight:600;letter-spacing:0;line-height:1.5}
-.faq summary:hover h3,.faq summary:focus-visible h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
-@media (max-width:60rem){.qa{grid-template-columns:1fr}}
-
-/* contact: the email, large, then three short notes */
-.contact{text-align:center}
-.contact .head{margin:0 auto}
-.mail{display:inline-block;margin-top:var(--s5);font-weight:600;font-size:clamp(1.375rem,.9rem + 2.6vw,2.75rem);letter-spacing:-.03em;color:var(--pine);word-break:break-word;text-decoration-thickness:2px}
-.mail:hover,.mail:focus-visible{text-decoration-thickness:4px}
-.contact .also{margin:var(--s3) auto 0;color:var(--muted)}
-.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3);margin-top:var(--s6);text-align:left}
-.notes > div{background:#fff;border-radius:var(--r);padding:var(--s4)}
-.notes h3{font-size:var(--t-small);font-weight:600;letter-spacing:0;color:var(--teal)}
-.notes > div > :not(h3){margin-top:var(--s2);font-size:var(--t-small)}
-.notes ul{padding-left:1.1rem}
-@media (max-width:52rem){.notes{grid-template-columns:1fr}}
-
-/* footer */
-footer{background:var(--cream);color:var(--ink);border-top:1px solid rgba(21,32,31,.12);padding:var(--s6) 0 var(--s7);font-size:var(--t-small)}
-footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:var(--s5)}
-footer h2{font-size:1rem;font-weight:600;letter-spacing:0;margin-bottom:var(--s3)}
-footer ul{list-style:none}
-footer li + li{margin-top:var(--s2)}
-footer p + p{margin-top:var(--s3)}
-footer .small{color:var(--muted)}
-
-/* ================= reduced motion: everywhere, including the hero ================= */
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  #stage{display:none}
-  .js .statictitle{visibility:visible}
-  .heroui .txt,.heroui .btn{opacity:1}
-  .js .tick__btn{display:none}
-}
-</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://capiraistudio.com/#org", "name": "CapirAI Studio", "url": "https://capiraistudio.com/", "logo": "https://capiraistudio.com/apple-touch-icon.png", "email": "samanta@capiraistudio.com", "description": "AI training for non-technical teams, in English and Italian, in London or online.", "founder": {"@type": "Person", "name": "Samanta Chittolina"}, "areaServed": ["GB", "IT"], "knowsLanguage": ["en-GB", "it-IT"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When can we book?", "acceptedAnswer": {"@type": "Answer", "text": "The courses run from spring 2027, and Courses 03 and 06 are built on request. Until then you can come to a free taster, register your interest in a course, or ask about the founding-client offer, which is for bookings confirmed by 31 March 2027."}}, {"@type": "Question", "name": "Does my team need any technical knowledge?", "acceptedAnswer": {"@type": "Answer", "text": "No. We start from what people already do at work, and I explain any technical word when it comes up."}}, {"@type": "Question", "name": "Is it safe? What about our data?", "acceptedAnswer": {"@type": "Answer", "text": "Every course teaches the same data rule. Work information goes only into business AI tools whose terms say it isn't used for training, and only as much as the task needs. It never goes into consumer tools, free or paid for yourself, while information your organisation has already published can go into any tool. Personal data, confidential documents and passwords don't go into any AI tool unless that use has been approved in writing. During the workshop I follow your organisation's rules, and where real documents would be risky we use sample data instead."}}, {"@type": "Question", "name": "We already have Copilot. Isn't that enough?", "acceptedAnswer": {"@type": "Answer", "text": "Most people with a new Copilot licence use it for a handful of tasks. The workshop runs in your own tool, so if your organisation has Copilot, we practise in Copilot, on your own kind of documents, with your rules about what can go into it."}}, {"@type": "Question", "name": "The LGA runs free AI training. How is this different?", "acceptedAnswer": {"@type": "Answer", "text": "The Local Government Association's free course is aimed at councillors. My workshops are for a team of officers, working on their own documents in the council's own tool, so that the time saved and the checking habits show up in the team's actual work."}}, {"@type": "Question", "name": "Do we need to go through procurement?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. Many councils let a budget holder buy below a set limit without a tender, so check your own contract procedure rules. A half day is £1,450, or £725 for a founding client. I'm happy to send what your procurement team needs: a written proposal, my terms of business and a supplier information pack."}}, {"@type": "Question", "name": "Are you on a public sector framework?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. You can book me directly, or through a training provider that is on a framework, where I work as an associate trainer."}}, {"@type": "Question", "name": "We're a small charity. Is there a lower price?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Discounted rates are available for small charities, and the founding-client half price is open to charities too. Email me with a line about your charity and I'll tell you what applies."}}, {"@type": "Question", "name": "Other organisations already run AI courses for charities. Why book a workshop?", "acceptedAnswer": {"@type": "Answer", "text": "Most charity AI courses are open sessions, where one or two people from your charity join people from other organisations. In my workshops the whole team trains together on its own funding bids and reports, so the team agrees one way of working that you can report to your trustees."}}, {"@type": "Question", "name": "We're worried about the ethics of AI. Will you cover that?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and it's the part of AI I most like teaching. Every course includes who builds these tools and what they cost, including the data, the low-paid work and the energy behind them, and the free taster spends its first 35 minutes on the bigger picture. The aim is for your team to decide how it wants to use AI, which can include deciding not to use it for some tasks."}}, {"@type": "Question", "name": "You're not a lawyer. Can you train a law firm?", "acceptedAnswer": {"@type": "Answer", "text": "I'm not, and I don't give legal advice. The workshop covers how the tools work, how to check what they give back and what must never be pasted into them, and it sits alongside your firm's own supervision. You get a dated record of who attended."}}, {"@type": "Question", "name": "Our software supplier, or our professional body, already trains us. What's different?", "acceptedAnswer": {"@type": "Answer", "text": "Supplier training covers one product, and professional body sessions are usually for individuals. My workshops train the whole team together on your own tools and templates, and cover the checking and judgement that apply whichever tool you use."}}, {"@type": "Question", "name": "Which AI tools do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "The principles work in whatever tool you use, including ChatGPT, Claude, Gemini and Microsoft Copilot. Where your organisation has already chosen a tool, we practise in that one."}}, {"@type": "Question", "name": "Some of my team are nervous about AI. Is that a problem?", "acceptedAnswer": {"@type": "Answer", "text": "No. In most groups a few people are nervous and a few are keen. Nobody is asked to show their work to the room, and I'd rather hear a worry early than have someone sit quietly through the session."}}, {"@type": "Question", "name": "Can you work with our IT team and our policies?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I'm happy to talk to IT or compliance beforehand so the workshop matches what's allowed and what's installed."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "A half-day session is £1,450 for up to 15 people. Prices are per session, not per person, and no VAT is added. See all prices and the founding-client offer. Every proposal states the full price before you commit to anything."}}, {"@type": "Question", "name": "Do you deliver in Italian?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every course can be run in English or Italian, in person or online. There's more in Italian."}}, {"@type": "Question", "name": "Can you adapt the workshop for accessibility needs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tell me in advance and I'll adjust: materials sent beforehand, large print, extra breaks, captions online, or anything else that helps."}}, {"@type": "Question", "name": "Can training providers book you?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I work as an associate trainer or AI subject expert, in English or Italian, including for accredited providers in Italy (enti di formazione). See for training providers."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="hero" id="top">
   <canvas id="stage" aria-hidden="true"></canvas>
-  <nav class="nav" aria-label="Main">
-    <div class="wrap">
-      <a class="brand" href="#top">Capir<b>AI</b> Studio</a>
-      <ul class="navlinks">
-        <li><a href="#courses">Courses</a></li>
-        <li><a href="#how">How I work</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#questions">Questions</a></li>
-        <!-- add when the first article is live: <li><a href="writing/">Writing</a></li> -->
-        <!-- add when the Italian page exists: <li><a href="it/" lang="it" hreflang="it">IT</a></li> -->
-        <li class="menu keep"><a href="#site-map">Menu</a></li>
-        <li class="keep"><a class="btn" href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <nav class="nav" aria-label="Main"><div class="wrap"><a class="brand" href="/">Capir<b>AI</b> Studio</a><ul class="navlinks"><li><a href="/courses/">Courses</a></li><li><a href="/taster/">Free taster</a></li><li><a href="/automation/">Automation</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/about/">About</a></li><li class="lang"><a href="/it/" lang="it" hreflang="it">Italiano</a></li><li class="menu keep"><a href="#site-map">Menu</a></li><li class="keep"><a class="btn" href="mailto:samanta@capiraistudio.com?subject=30-minute%20call&body=Hello%20Sam%2C%0A%0AI%27d%20like%20to%20book%20a%2030-minute%20call.%0A%0AOrganisation%3A%0AWhat%20I%27d%20like%20to%20talk%20about%3A%0ATimes%20that%20suit%20me%20in%20the%20next%20two%20weeks%3A%0A">Book a call</a></li></ul></div></nav>
   <div class="statictitle" aria-hidden="true"><div class="wrap">CapirAI</div></div>
   <div class="heroui">
     <div class="wrap">
       <div class="txt">
-        <h1>AI training for teams who don't work in tech</h1>
+        <h1>AI workshops for teams who have ChatGPT or Copilot at work and haven't had any training on it yet</h1>
         <p>Half-day and one-day workshops in English or Italian, at your office in London or online.</p>
       </div>
-      <a class="btn" href="#courses">See the courses</a>
+      <div class="actions">
+        <a class="btn" href="mailto:samanta@capiraistudio.com?subject=30-minute%20call&body=Hello%20Sam%2C%0A%0AI%27d%20like%20to%20book%20a%2030-minute%20call.%0A%0AOrganisation%3A%0AWhat%20I%27d%20like%20to%20talk%20about%3A%0ATimes%20that%20suit%20me%20in%20the%20next%20two%20weeks%3A%0A">Book a 30-minute call <span class="arr" aria-hidden="true">→</span></a>
+        <a class="textlink" href="#courses">or see the courses</a>
+      </div>
     </div>
   </div>
 </header>
-
+<main id="main">
 <div class="tick" id="tick">
-  <div class="tick__win">
-    <div class="tick__t">
-      <ul class="tick__set">
-        <li>AI foundations</li><li>prompting and checking</li><li>working with data</li><li>AI policy</li><li>AI for HR</li><li>English</li><li lang="it">italiano</li><li>London</li><li>on site</li><li>online</li>
-      </ul>
-      <ul class="tick__set" aria-hidden="true">
-        <li>AI foundations</li><li>prompting and checking</li><li>working with data</li><li>AI policy</li><li>AI for HR</li><li>English</li><li lang="it">italiano</li><li>London</li><li>on site</li><li>online</li>
-      </ul>
-    </div>
-  </div>
+  <div class="tick__win"><div class="tick__t">
+    <ul class="tick__set"><li>AI foundations</li><li>prompting and checking</li><li>working with data</li><li>AI policy</li><li>AI for HR</li><li>Copilot adoption</li><li>English</li><li lang="it">italiano</li><li>London</li><li>on site</li><li>online</li></ul>
+    <ul class="tick__set" aria-hidden="true"><li>AI foundations</li><li>prompting and checking</li><li>working with data</li><li>AI policy</li><li>AI for HR</li><li>Copilot adoption</li><li>English</li><li lang="it">italiano</li><li>London</li><li>on site</li><li>online</li></ul>
+  </div></div>
   <button class="tick__btn" type="button" id="tickbtn">Pause</button>
 </div>
-
-<main id="main">
-
-<!-- FREE TASTER ===================================================== -->
+<section class="sec s-paper" id="who" aria-labelledby="who-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="who-h">Who I work with</h2>
+      <p class="muted">Most people in my sessions don't work in technology, and some are quite uneasy about AI. These are the teams I know best.</p>
+    </div>
+    <ul class="who"><li><h3>Council and public sector teams</h3><p>From 2021 to March 2026 I was a training manager, then a product lead, at Polaris, a software company that supplies London councils, so I've trained council users on the systems they work in every day and I know how a new rollout lands on a busy team. I run the workshop in the tool the council already has, such as Microsoft 365 Copilot.</p></li><li><h3>Charities</h3><p>Small and mid-size charities, where a handful of people often share the fundraising, the reporting and the service work. The team practises on its own funding bids and reports during the session.</p></li><li><h3>HR teams</h3><p>I'm CIPD Level 5 qualified in learning and development. Course 05 is written for HR and recruitment teams, including checking an AI-written job advert and comparing an AI summary of a grievance meeting with the real notes.</p></li><li><h3>Small professional firms</h3><p>Law firms and other small firms where most of the day goes on reading and writing documents for clients. Client confidentiality comes up early, because the data rule in every course is strict about what goes into an AI tool.</p></li></ul>
+  </div>
+</section>
 <section class="sec s-pine taster" id="taster" aria-labelledby="taster-h">
   <div class="wrap">
     <div class="ticket">
       <div class="main">
         <p class="eyebrow">Free taster · online</p>
         <h2 id="taster-h">Free taster: AI, who's behind it and how to use it well</h2>
-        <p>A 60-minute online session for people who use AI at work, or are about to, and want to understand it better. We look at how generative AI works in plain words, who builds it and who pays for it, including the data, the low-paid work and the energy behind it, and who regulates it in the UK and the EU. Then we try it on a real work task and look at how to check what comes back.</p>
+        <p>Most AI training starts and ends with prompts. This hour starts with the companies behind the tool on your screen, from the chipmakers and cloud providers to the model makers and who owns them, and with the costs that don't show up on the bill, including copyright, the people who label data and the energy data centres use. Then it gets practical: how to ask clearly, how to check an answer before you trust it, and what never to paste into an AI tool, with five minutes to try it in the tool you already use.</p>
+        <p>It's for people who use AI at work, or are about to, and don't work in tech. Councils, charities and HR teams are very welcome, and so are people who are sceptical.</p>
       </div>
       <div class="stub">
-        <ul class="tags" aria-label="Details">
-          <li>Online</li><li>60 minutes</li><li>Free</li><li>Up to 20 places</li>
-        </ul>
-        <a class="btn" href="[FORM LINK]">Register your interest <span class="arr" aria-hidden="true">→</span></a>
-        <p class="small">The form asks a few questions about your role and what you'd like to learn, so I can shape the session around the people coming.</p>
+        <ul class="tags"><li>Online</li><li>60 minutes</li><li>Free</li><li>Up to 20 places</li></ul>
+        <a class="btn btn-ghost" href="mailto:samanta@capiraistudio.com?subject=Free%20taster&body=Hello%20Sam%2C%0A%0AI%27d%20like%20a%20place%20on%20the%20next%20free%20taster.%0A%0AName%3A%0AJob%20title%20and%20organisation%3A%0AWhat%20I%27d%20like%20to%20learn%3A%0AAny%20access%20needs%3A%0A">Book a free place <span class="arr" aria-hidden="true">→</span></a>
+        <p class="small">In English. Italian sessions are listed on the <a href="/it/taster/" lang="it" hreflang="it">Italian page</a>. You'll get a two-page handout afterwards. <a href="/taster/">What the session covers</a>, or try the <a href="/free-course/">free self-paced course</a>.</p>
       </div>
     </div>
   </div>
 </section>
-
-<!-- WHAT I DO ========================================================= -->
 <section class="sec s-pine" id="what" aria-labelledby="what-h">
   <div class="wrap what">
     <div class="head">
       <p class="eyebrow">What I do</p>
-      <h2 id="what-h">I run AI workshops for teams who use ChatGPT or Copilot at work but were never shown how.</h2>
+      <h2 id="what-h">I run AI workshops for teams who use Copilot or ChatGPT at work but were never shown how.</h2>
       <p class="lead muted">Most people I train picked these tools up by trial and error. In a workshop we take real tasks from your team's week and practise writing a request that gets a usable first draft, spotting an answer that sounds right and isn't, and agreeing what should never be pasted into a chatbot. Nobody needs a technical background.</p>
     </div>
     <ul class="tiles">
-      <li><h3>Who for</h3><p>HR and people teams, councils and other public sector teams, and charities. Most people in the room don't work in technology, and some are uneasy about AI.</p></li>
       <li><h3>Where</h3><p>At your office (in London or further afield) or online.</p></li>
       <li><h3>Languages</h3><p>English or Italian. Italian is my first language.</p></li>
       <li><h3>Afterwards</h3><p>Everyone gets the session notes, and I follow up with you to see what people are still using.</p></li>
     </ul>
   </div>
 </section>
-
-<!-- COURSES (with where teams usually start) ========================= -->
 <section class="sec s-mint" id="courses" aria-labelledby="courses-h">
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Courses</p>
-      <h2 id="courses-h">Five workshops, running from spring 2027</h2>
-      <p class="muted">Pick the situation closest to your team's and you'll see the workshop I'd start with. If it fits, register your interest and I'll email you when dates are set. Prices are per session, not per person.</p>
+      <h2 id="courses-h">Six workshops, four running from spring 2027</h2>
+      <p class="muted">Pick the situation closest to your team's and you'll see the workshop I'd start with. If it fits, register your interest and I'll email you when dates are set. Prices are per session, not per person. <a href="/courses/">All six courses on one page</a>.</p>
     </div>
     <div class="chooser">
       <div class="situations" role="tablist" aria-label="Situations" aria-orientation="vertical">
-        <button class="situation" type="button" role="tab" id="t-foundations" aria-controls="c-foundations" aria-selected="true">“Half the team is curious, half is worried, and a few have never tried it.”</button>
-        <button class="situation" type="button" role="tab" id="t-prompting" aria-controls="c-prompting" aria-selected="false" tabindex="-1">“People use AI every day, but nobody checks what it gives them.”</button>
-        <button class="situation" type="button" role="tab" id="t-data" aria-controls="c-data" aria-selected="false" tabindex="-1">“People make decisions from dashboards and reports they don't fully trust.”</button>
-        <button class="situation" type="button" role="tab" id="t-policy" aria-controls="c-policy" aria-selected="false" tabindex="-1">“People are already using ChatGPT, and nobody has said what's allowed.”</button>
-        <button class="situation" type="button" role="tab" id="t-roles" aria-controls="c-roles" aria-selected="false" tabindex="-1">“Our HR team is using AI on applications and wants to know what's safe.”</button>
+        <button class="situation" type="button" role="tab" id="t-foundations" aria-controls="c-foundations" aria-selected="true">“Half the team is curious, half is worried, and a few have never tried it.”</button><button class="situation" type="button" role="tab" id="t-prompting" aria-controls="c-prompting" aria-selected="false" tabindex="-1">“People use AI every day, but nobody checks what it gives them.”</button><button class="situation" type="button" role="tab" id="t-data" aria-controls="c-data" aria-selected="false" tabindex="-1">“People make decisions from dashboards and reports they don't fully trust.”</button><button class="situation" type="button" role="tab" id="t-policy" aria-controls="c-policy" aria-selected="false" tabindex="-1">“People are already using ChatGPT, and nobody has said what's allowed.”</button><button class="situation" type="button" role="tab" id="t-roles" aria-controls="c-roles" aria-selected="false" tabindex="-1">“Our HR team is using AI on applications and wants to know what's safe.”</button><button class="situation" type="button" role="tab" id="t-copilot" aria-controls="c-copilot" aria-selected="false" tabindex="-1">“We've bought Copilot licences, and most people have opened it twice.”</button>
       </div>
       <div class="panels">
-
-        <article class="course" id="c-foundations" role="tabpanel" aria-labelledby="t-foundations">
-          <div class="txt">
-            <p class="if">If half the team is curious, half is worried, and a few have never tried it:</p>
-            <p class="n">Course 01</p>
-            <h3>AI foundations for teams</h3>
-            <p class="for"><b>For:</b> a whole team, including people who have never used these tools.</p>
-            <p>Everyone starts from the same place, including people who've never opened ChatGPT. We cover how these tools produce an answer, who builds them and what that means for your organisation, then practise on documents your team already works with.</p>
-          </div>
-          <div class="spec">
-            <ul aria-label="Details"><li>Half day (3½ hours)</li><li>Up to 15 people</li><li>In person or online</li><li>English or Italian</li><li>From spring 2027</li></ul>
-            <a class="btn" href="[FORM LINK]" aria-label="Register interest: AI foundations for teams">Register interest <span class="arr" aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="course" id="c-prompting" role="tabpanel" aria-labelledby="t-prompting" hidden>
-          <div class="txt">
-            <p class="if">If people use AI every day, but nobody checks what it gives them:</p>
-            <p class="n">Course 02</p>
-            <h3>Prompting and checking</h3>
-            <p class="for"><b>For:</b> people who already use AI and want results they can rely on.</p>
-            <p>Some people get useful drafts out of AI and others give up after a week. In my experience the difference is how they ask and whether they check the answer, so we spend the session on both, using your team's own tasks.</p>
-          </div>
-          <div class="spec">
-            <ul aria-label="Details"><li>Half day</li><li>Up to 12 people</li><li>In person or online</li><li>English or Italian</li><li>From spring 2027</li></ul>
-            <a class="btn" href="[FORM LINK]" aria-label="Register interest: Prompting and checking">Register interest <span class="arr" aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="course" id="c-data" role="tabpanel" aria-labelledby="t-data" hidden>
-          <div class="txt">
-            <p class="if">If people make decisions from dashboards and reports they don't fully trust:</p>
-            <p class="n">Course 03</p>
-            <h3>Working with data without being an analyst</h3>
-            <p class="for"><b>For:</b> people who read dashboards, interpret reports, question numbers or write summaries based on them.</p>
-            <p>Decisions often get made from a chart nobody in the room has questioned. We practise asking where a number came from, what it leaves out and whether a comparison is fair, with the same checking habits as the AI workshops.</p>
-          </div>
-          <div class="spec">
-            <ul aria-label="Details"><li>Half day</li><li>Group size: please enquire</li><li>In person or online</li><li>English or Italian</li><li>From spring 2027</li></ul>
-            <a class="btn" href="[FORM LINK]" aria-label="Register interest: Working with data without being an analyst">Register interest <span class="arr" aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="course" id="c-policy" role="tabpanel" aria-labelledby="t-policy" hidden>
-          <div class="txt">
-            <p class="if">If people are already using ChatGPT, and nobody has said what's allowed:</p>
-            <p class="n">Course 04</p>
-            <h3>AI policy and governance for managers</h3>
-            <p class="for"><b>For:</b> leadership and compliance teams.</p>
-            <p>If nobody has written down what's allowed, each person decides for themselves. In one day we draft your internal AI policy, list the AI tools people are actually using, and agree who owns each part, with dates.</p>
-          </div>
-          <div class="spec">
-            <ul aria-label="Details"><li>One day</li><li>English or Italian</li><li>From spring 2027</li></ul>
-            <a class="btn" href="[FORM LINK]" aria-label="Register interest: AI policy and governance for managers">Register interest <span class="arr" aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="course" id="c-roles" role="tabpanel" aria-labelledby="t-roles" hidden>
-          <div class="txt">
-            <p class="if">If your HR team is using AI on applications and wants to know what's safe:</p>
-            <p class="n">Course 05</p>
-            <h3>AI for HR and recruitment</h3>
-            <p class="for"><b>For:</b> HR and recruitment teams. There are also versions for marketing and communications, finance and operations, and client-facing teams.</p>
-            <p>HR teams use AI on the most sensitive material an organisation holds, which is information about people. Screening applications or summarising a performance conversation carries risks that writing a newsletter doesn't, and we work through those on your own job adverts and templates.</p>
-          </div>
-          <div class="spec">
-            <ul aria-label="Details"><li>Half day</li><li>Up to 12 people</li><li>In person or online</li><li>English or Italian</li><li>From spring 2027</li></ul>
-            <a class="btn" href="[FORM LINK]" aria-label="Register interest: AI for HR and recruitment">Register interest <span class="arr" aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
+        <div class="course" id="c-foundations" role="tabpanel" aria-labelledby="t-foundations">
+  <div class="txt">
+    <p class="if">If half the team is curious, half is worried, and a few have never tried it:</p>
+    <p class="n">Course 01</p>
+    <h3>AI foundations for teams</h3>
+    <p class="for"><b>For:</b> a whole team, including people who have never used these tools.</p>
+    <p>Everyone starts from the same place, including people who've never opened ChatGPT. We look at the different kinds of AI your organisation already uses and how each one gets things wrong, practise checking an AI summary against the original, sort your team's own information into what can and can't go into an AI tool, and try one real task from the week in the tool you already have, timing it so you can see whether it helps.</p>
+    <p class="more"><a href="/courses/ai-foundations/">Course 01 in full, with the price<span class="visually-hidden">: AI foundations for teams</span></a></p>
+  </div>
+  <div class="spec">
+    <ul><li>Half day (3½ hours)</li><li>Up to 15 people</li><li>In person or online</li><li>English or Italian</li><li>From spring 2027</li></ul>
+    <a class="btn" href="mailto:samanta@capiraistudio.com?subject=Register%20interest%3A%20Course%2001%2C%20AI%20foundations%20for%20teams&body=Hello%20Sam%2C%0A%0AI%27m%20interested%20in%20Course%2001%2C%20AI%20foundations%20for%20teams%2C%20for%20my%20team.%0A%0AOrganisation%3A%0ARoughly%20how%20many%20people%3A%0AIn%20person%20or%20online%3A%0AEnglish%20or%20Italian%3A%0A" aria-label="Register interest: AI foundations for teams">Register interest <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div><div class="course" id="c-prompting" role="tabpanel" aria-labelledby="t-prompting" hidden>
+  <div class="txt">
+    <p class="if">If people use AI every day, but nobody checks what it gives them:</p>
+    <p class="n">Course 02</p>
+    <h3>Prompting and checking</h3>
+    <p class="for"><b>For:</b> people who already use AI and want results they can rely on.</p>
+    <p>Some people get useful drafts out of AI and others give up after a week. In my experience the difference is what they do after the first answer, so we practise improving a weak draft in a few rounds, getting answers from your own documents with the sentence each point came from, turning notes into tables you can trust, and checking for the kind of mistake each task is likely to have, on realistic examples from your sector and then on one task from your own week.</p>
+    <p class="more"><a href="/courses/prompting-and-checking/">Course 02 in full, with the price<span class="visually-hidden">: Prompting and checking</span></a></p>
+  </div>
+  <div class="spec">
+    <ul><li>Half day</li><li>Up to 12 people</li><li>In person or online</li><li>English or Italian</li><li>From spring 2027</li></ul>
+    <a class="btn" href="mailto:samanta@capiraistudio.com?subject=Register%20interest%3A%20Course%2002%2C%20Prompting%20and%20checking&body=Hello%20Sam%2C%0A%0AI%27m%20interested%20in%20Course%2002%2C%20Prompting%20and%20checking%2C%20for%20my%20team.%0A%0AOrganisation%3A%0ARoughly%20how%20many%20people%3A%0AIn%20person%20or%20online%3A%0AEnglish%20or%20Italian%3A%0A" aria-label="Register interest: Prompting and checking">Register interest <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div><div class="course" id="c-data" role="tabpanel" aria-labelledby="t-data" hidden>
+  <div class="txt">
+    <p class="if">If people make decisions from dashboards and reports they don't fully trust:</p>
+    <p class="n">Course 03</p>
+    <h3>Working with data without being an analyst</h3>
+    <p class="for"><b>For:</b> people who read dashboards, interpret reports, question numbers or write summaries based on them.</p>
+    <p>Decisions often get made from a chart nobody in the room has questioned. We practise asking where a number came from, what it leaves out and whether a comparison is fair, check an analysis an AI tool did by redoing two of the sums, and rewrite a summary so a reader can't take the wrong meaning from the numbers in it.</p>
+    <p class="more"><a href="/courses/working-with-data/">Course 03 in full, with the price<span class="visually-hidden">: Working with data without being an analyst</span></a></p>
+  </div>
+  <div class="spec">
+    <ul><li>Half day</li><li>Up to 12 people</li><li>In person or online</li><li>English or Italian</li><li>Built on request</li></ul>
+    <a class="btn" href="mailto:samanta@capiraistudio.com?subject=Register%20interest%3A%20Course%2003%2C%20Working%20with%20data%20without%20being%20an%20analyst&body=Hello%20Sam%2C%0A%0AI%27m%20interested%20in%20Course%2003%2C%20Working%20with%20data%20without%20being%20an%20analyst%2C%20for%20my%20team.%0A%0AOrganisation%3A%0ARoughly%20how%20many%20people%3A%0AIn%20person%20or%20online%3A%0AEnglish%20or%20Italian%3A%0A" aria-label="Register interest: Working with data without being an analyst">Register interest <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div><div class="course" id="c-policy" role="tabpanel" aria-labelledby="t-policy" hidden>
+  <div class="txt">
+    <p class="if">If people are already using ChatGPT, and nobody has said what's allowed:</p>
+    <p class="n">Course 04</p>
+    <h3>AI policy and governance for managers</h3>
+    <p class="for"><b>For:</b> leadership and compliance teams, with your data protection lead in the room.</p>
+    <p>If nobody has written down what's allowed, each person decides for themselves. In one day we list the AI tools people are actually using, including the features your suppliers have switched on, decide which uses are fine and which need conditions, draft your internal AI policy using your own AI tool, test it against an incident, and agree who owns each part, with dates.</p>
+    <p class="more"><a href="/courses/ai-policy-and-governance/">Course 04 in full, with the price<span class="visually-hidden">: AI policy and governance for managers</span></a></p>
+  </div>
+  <div class="spec">
+    <ul><li>One day</li><li>Up to 12 people</li><li>In person, or online as two half-days</li><li>English or Italian</li><li>From spring 2027</li></ul>
+    <a class="btn" href="mailto:samanta@capiraistudio.com?subject=Register%20interest%3A%20Course%2004%2C%20AI%20policy%20and%20governance%20for%20managers&body=Hello%20Sam%2C%0A%0AI%27m%20interested%20in%20Course%2004%2C%20AI%20policy%20and%20governance%20for%20managers%2C%20for%20my%20team.%0A%0AOrganisation%3A%0ARoughly%20how%20many%20people%3A%0AIn%20person%20or%20online%3A%0AEnglish%20or%20Italian%3A%0A" aria-label="Register interest: AI policy and governance for managers">Register interest <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div><div class="course" id="c-roles" role="tabpanel" aria-labelledby="t-roles" hidden>
+  <div class="txt">
+    <p class="if">If your HR team is using AI on applications and wants to know what's safe:</p>
+    <p class="n">Course 05</p>
+    <h3>AI for HR and recruitment</h3>
+    <p class="for"><b>For:</b> HR and recruitment teams, and managers who recruit. Versions for council casework, charity services and legal teams can be built on request.</p>
+    <p>HR teams use AI on the most sensitive material an organisation holds, which is information about people. We check an AI-written job advert for requirements the job doesn't need, question a screening tool's sales pitch and its results, compare an AI summary of a grievance meeting with the real notes, and try your own HR tasks with a check built for HR.</p>
+    <p class="more"><a href="/courses/ai-for-hr/">Course 05 in full, with the price<span class="visually-hidden">: AI for HR and recruitment</span></a></p>
+  </div>
+  <div class="spec">
+    <ul><li>Half day</li><li>Up to 12 people</li><li>In person or online</li><li>English or Italian</li><li>From spring 2027</li></ul>
+    <a class="btn" href="mailto:samanta@capiraistudio.com?subject=Register%20interest%3A%20Course%2005%2C%20AI%20for%20HR%20and%20recruitment&body=Hello%20Sam%2C%0A%0AI%27m%20interested%20in%20Course%2005%2C%20AI%20for%20HR%20and%20recruitment%2C%20for%20my%20team.%0A%0AOrganisation%3A%0ARoughly%20how%20many%20people%3A%0AIn%20person%20or%20online%3A%0AEnglish%20or%20Italian%3A%0A" aria-label="Register interest: AI for HR and recruitment">Register interest <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div><div class="course" id="c-copilot" role="tabpanel" aria-labelledby="t-copilot" hidden>
+  <div class="txt">
+    <p class="if">If you've bought Copilot licences, and most people have opened it twice:</p>
+    <p class="n">Course 06</p>
+    <h3>Copilot and enterprise AI adoption</h3>
+    <p class="for"><b>For:</b> teams with Microsoft 365 Copilot, or with ChatGPT, Gemini or Claude on a business plan.</p>
+    <p>Microsoft 365 Copilot can see what you can see across your organisation's files, emails and meetings, which makes it useful and makes overshared files easy to find. We use it on real tasks in Outlook, Teams, Word and Excel (or the equivalent apps for ChatGPT Enterprise, Gemini or Claude), check what it produces against the source, look at what it can reach and what to do about it, and time one task so you can measure adoption.</p>
+    <p class="more"><a href="/courses/copilot-adoption/">Course 06 in full, with the price<span class="visually-hidden">: Copilot and enterprise AI adoption</span></a></p>
+  </div>
+  <div class="spec">
+    <ul><li>Half day</li><li>Up to 12 people</li><li>In person or online</li><li>English or Italian</li><li>Built on request</li></ul>
+    <a class="btn" href="mailto:samanta@capiraistudio.com?subject=Register%20interest%3A%20Course%2006%2C%20Copilot%20and%20enterprise%20AI%20adoption&body=Hello%20Sam%2C%0A%0AI%27m%20interested%20in%20Course%2006%2C%20Copilot%20and%20enterprise%20AI%20adoption%2C%20for%20my%20team.%0A%0AOrganisation%3A%0ARoughly%20how%20many%20people%3A%0AIn%20person%20or%20online%3A%0AEnglish%20or%20Italian%3A%0A" aria-label="Register interest: Copilot and enterprise AI adoption">Register interest <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div>
       </div>
     </div>
   </div>
 </section>
-
-<!-- HOW I WORK ======================================================== -->
+<section class="sec s-sand" id="automation" aria-labelledby="automation-h">
+  <div class="wrap split">
+    <div class="head">
+      <p><span class="newtag">New in December 2026</span></p>
+      <h2 id="automation-h">AI workflow automation, alongside the training</h2>
+      <p class="lead">I now also set up small AI automations for the repetitive parts of a team's work, sold together with a workshop, so the people using them know how to check what they produce.</p>
+      <p>It's new, so there are no case studies yet, and I'll say so in any proposal. <a href="/automation/">How it works and what it costs</a>.</p>
+    </div>
+  </div>
+</section>
 <section class="sec s-paper" id="how" aria-labelledby="how-h">
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">How I work</p>
-      <h2 id="how-h">Booking a workshop starts with an email</h2>
+      <h2 id="how-h">Booking a workshop starts with a call or an email</h2>
     </div>
     <ol class="steps">
-      <li><h3>You email me</h3><p>Tell me a little about your team and what you need. A few lines is enough.</p></li>
+      <li><h3>You get in touch</h3><p>Book a call or email me a few lines about your team and what you need.</p></li>
       <li><h3>We talk for 30 minutes</h3><p>I ask who'll be in the room, which tools you use and what's worrying people.</p></li>
       <li><h3>I send a written proposal</h3><p>It says which workshop, what I'll change for your team, and the full price.</p></li>
       <li><h3>The workshop</h3><p>Half a day or a full day. People practise on their own documents, or on sample ones if theirs are sensitive.</p></li>
@@ -526,19 +233,17 @@ footer .small{color:var(--muted)}
           <div><dt>Full day, up to 15 people</dt><dd>£1,950</dd></div>
           <div><dt>Two half-days booked together</dt><dd>£2,100</dd></div>
         </dl>
-        <p class="note">The policy and governance day, and longer programmes, are quoted on request. Fifteen people on a half day comes to under £100 each.</p>
+        <p class="note">The AI policy and governance day is £2,400. Fifteen people on a half day comes to under £100 each. <a href="/pricing/">All prices</a>.</p>
         <p class="note">I'm a sole trader and not VAT registered, so no VAT is added.</p>
       </div>
       <div class="founding" id="founding">
         <h3>Founding clients: half price</h3>
-        <p>The first three organisations that book a session by 31 March 2027 pay half price. In return, I ask to name you as a client, to measure one task with your team before and after the session, and for a short written comment afterwards.</p>
-        <a class="btn" href="mailto:samanta@capiraistudio.com?subject=Founding%20client%20offer">Email me about the offer <span class="arr" aria-hidden="true">→</span></a>
+        <p>The first three organisations that confirm a booking by 31 March 2027, for delivery by 30 June 2027, pay half price: £725 for a half day. In return, I name you as a client, we measure one task with your team before and after the session, and you give me a short written comment afterwards. You approve the wording of both.</p>
+        <a class="btn" href="/pricing/#founding">The offer in full <span class="arr" aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
 </section>
-
-<!-- ABOUT ============================================================= -->
 <section class="sec s-sand" id="about" aria-labelledby="about-h">
   <div class="wrap">
     <div class="head">
@@ -546,49 +251,17 @@ footer .small{color:var(--muted)}
       <h2 id="about-h">I'm Samanta, and I run CapirAI Studio on my own from London.</h2>
     </div>
     <div class="about">
-      <img class="portrait" src="portrait.jpg" width="749" height="1000" alt="Samanta, smiling, in a white top against a plain grey background">
+      <img class="portrait" src="/portrait.jpg" width="749" height="1000" alt="Samanta, smiling, in a white top against a plain grey background">
       <div class="story">
-        <p class="lead">I started in customer support in 2015 and moved into training in 2018. Since then I've set up enterprise software for finance teams and councils and trained the people who had to use it, including more than 20 sessions in four weeks for one council's rollout.</p>
-        <p>In a previous role I built an internal assistant on Microsoft 365 Copilot that answered staff questions from our own documentation, and support desk queries went down by 15% in a quarter. Most of the people I've trained didn't choose to work with technology. They were handed a new system and expected to get on with it, which is often how AI arrives too.</p>
+        <p class="lead">I've spent about eight years putting enterprise software into organisations and training the people who have to use it, a lot of them in London councils. Between 2024 and 2025 I deployed Microsoft 365 Copilot and built internal knowledge assistants, and in 2026 I worked on AI literacy courses for a consultancy.</p>
+        <p>Most of the people I've trained didn't choose to work with technology. They were handed a new system and expected to get on with it, which is often how AI arrives too.</p>
         <h3>The name</h3>
         <p><i lang="it">Capire</i> is Italian for “to understand”. I'm Italian, and I chose the name because you shouldn't need a technical background to understand the tools your organisation is bringing in.</p>
+        <p><a href="/about/">More about my background and qualifications</a></p>
       </div>
     </div>
-    <div class="creds" aria-label="Background and credentials" role="group">
-      <div class="cred tall"><h3>AI and tech work</h3><ul>
-        <li>Delivered AI literacy training to corporate teams in previous roles</li>
-        <li>Built an internal knowledge assistant on Microsoft 365 Copilot that cut support desk queries by 15% in a quarter</li>
-        <li>Led the adoption of an AI tool for writing correspondence, from user interviews to daily use</li>
-        <li>Designed an accredited RQF Level 5 programme in applied AI, and set up custom Claude Skills to speed up producing its slides in the house style</li>
-        <li>Built <a href="https://plantripai.com/">PlanTripAI</a>, a travel itinerary planner that runs on the Claude and OpenAI APIs</li>
-        <li>Designed and built the <a href="https://esska-focus-meetings.org/">event websites</a> for ESSKA, a European medical society</li>
-        <li>Led a reporting move from a legacy system to Azure Databricks and Power BI</li>
-        <li>Designed and built this website</li>
-      </ul></div>
-      <div class="cred"><h3>Experience</h3><p>More than eight years implementing enterprise software and training the people who use it, in the public sector, finance and customer service. Based in London, working in English and Italian.</p></div>
-      <div class="cred"><h3>Qualifications</h3><ul>
-        <li>CIPD Level 5 Certificate in Learning and Development (2022)</li>
-        <li>Google UX Design Certificate (2023)</li>
-        <li>ITIL 4 Foundation (2024)</li>
-        <li>Code First Girls: Data and Software Engineering (2024), Cybersecurity (2025)</li>
-      </ul></div>
-      <div class="cred"><h3>Studying</h3><p>MA in AI for Digital Transformation, University of Southampton (completing May 2028)</p></div>
-    </div>
   </div>
 </section>
-
-<!-- WRITING: uncomment when the first article is in writing/.
-<section class="sec s-paper" id="writing" aria-labelledby="writing-h">
-  <div class="wrap">
-    <div class="head"><p class="eyebrow">Writing</p><h2 id="writing-h">Short pieces on using AI well at work.</h2></div>
-    <ul class="faq" style="margin-top:var(--s5)">
-      <li><p class="small muted"><time datetime="2026-12-01">1 December 2026</time></p><h3><a href="writing/article-slug.html">Article title</a></h3><p>One sentence on what it says.</p></li>
-    </ul>
-  </div>
-</section>
--->
-
-<!-- QUESTIONS ========================================================= -->
 <section class="sec s-paper" id="questions" aria-labelledby="questions-h">
   <div class="wrap qa">
     <div class="head">
@@ -596,40 +269,17 @@ footer .small{color:var(--muted)}
       <h2 id="questions-h">Common questions</h2>
       <p><a href="mailto:samanta@capiraistudio.com">Email me a question</a></p>
     </div>
-    <ul class="faq">
-      <li><details><summary><h3>When can we book?</h3></summary>
-        <p>The courses run from spring 2027. Until then, you can come to a free taster, register your interest in a course, or get in touch about the founding-client offer.</p></details></li>
-      <li><details><summary><h3>Does my team need any technical knowledge?</h3></summary>
-        <p>No. We start from what people already do at work, and I explain any technical word when it comes up.</p></details></li>
-      <li><details><summary><h3>Is it safe? What about our data?</h3></summary>
-        <p>What not to put into AI tools is part of every course. During the workshop I follow your organisation's rules, and where real documents would be risky we use sample data instead.</p></details></li>
-      <li><details><summary><h3>Which AI tools do you cover?</h3></summary>
-        <p>The principles work in whatever tool you use, including ChatGPT, Claude, Gemini and Microsoft Copilot. I run the live demonstrations in Claude, and where your organisation has already chosen a tool, we practise in that one.</p></details></li>
-      <li><details><summary><h3>Some of my team are nervous about AI. Is that a problem?</h3></summary>
-        <p>No. In most groups a few people are nervous and a few are keen. Nobody is asked to show their work to the room, and I'd rather hear a worry early than have someone sit quietly through the session.</p></details></li>
-      <li><details><summary><h3>Can you work with our IT team and our policies?</h3></summary>
-        <p>Yes. I'm happy to talk to IT or compliance beforehand so the workshop matches what's allowed and what's installed.</p></details></li>
-      <li><details><summary><h3>How much does it cost?</h3></summary>
-        <p>A half-day session is £1,450 for up to 15 people. Prices are per session, not per person. See <a href="#prices">all prices</a>. Every proposal states the full price before you commit to anything.</p></details></li>
-      <li><details><summary><h3>Do you deliver in Italian?</h3></summary>
-        <p>Yes. Every course can be run in English or Italian, in person or online.</p></details></li>
-      <li><details><summary><h3>Can you adapt the workshop for accessibility needs?</h3></summary>
-        <p>Yes. Tell me in advance and I'll adjust: materials sent beforehand, large print, extra breaks, captions online, or anything else that helps.</p></details></li>
-      <li><details><summary><h3>Can training providers book you?</h3></summary>
-        <p>Yes. I can run sessions as an associate trainer or AI subject expert, in English or Italian. That includes accredited providers in Italy (<i lang="it">enti di formazione</i>) putting together longer modular programmes.</p></details></li>
-    </ul>
+    <ul class="faq"><li><details><summary><h3>When can we book?</h3></summary><p>The courses run from spring 2027, and Courses 03 and 06 are built on request. Until then you can come to a free taster, register your interest in a course, or ask about the founding-client offer, which is for bookings confirmed by 31 March 2027.</p></details></li><li><details><summary><h3>Does my team need any technical knowledge?</h3></summary><p>No. We start from what people already do at work, and I explain any technical word when it comes up.</p></details></li><li><details><summary><h3>Is it safe? What about our data?</h3></summary><p>Every course teaches the same data rule. Work information goes only into business AI tools whose terms say it isn't used for training, and only as much as the task needs. It never goes into consumer tools, free or paid for yourself, while information your organisation has already published can go into any tool. Personal data, confidential documents and passwords don't go into any AI tool unless that use has been approved in writing. During the workshop I follow your organisation's rules, and where real documents would be risky we use sample data instead.</p></details></li><li><details><summary><h3>We already have Copilot. Isn't that enough?</h3></summary><p>Most people with a new Copilot licence use it for a handful of tasks. The workshop runs in your own tool, so if your organisation has Copilot, we practise in Copilot, on your own kind of documents, with your rules about what can go into it.</p></details></li><li><details><summary><h3>The LGA runs free AI training. How is this different?</h3></summary><p>The Local Government Association's free course is aimed at councillors. My workshops are for a team of officers, working on their own documents in the council's own tool, so that the time saved and the checking habits show up in the team's actual work.</p></details></li><li><details><summary><h3>Do we need to go through procurement?</h3></summary><p>Not always. Many councils let a budget holder buy below a set limit without a tender, so check your own contract procedure rules. A half day is £1,450, or £725 for a founding client. I'm happy to send what your procurement team needs: a written proposal, my terms of business and a supplier information pack.</p></details></li><li><details><summary><h3>Are you on a public sector framework?</h3></summary><p>Not yet. You can book me directly, or through a training provider that is on a framework, where I work as an associate trainer.</p></details></li><li><details><summary><h3>We're a small charity. Is there a lower price?</h3></summary><p>Yes. Discounted rates are available for small charities, and the founding-client half price is open to charities too. Email me with a line about your charity and I'll tell you what applies.</p></details></li><li><details><summary><h3>Other organisations already run AI courses for charities. Why book a workshop?</h3></summary><p>Most charity AI courses are open sessions, where one or two people from your charity join people from other organisations. In my workshops the whole team trains together on its own funding bids and reports, so the team agrees one way of working that you can report to your trustees.</p></details></li><li><details><summary><h3>We're worried about the ethics of AI. Will you cover that?</h3></summary><p>Yes, and it's the part of AI I most like teaching. Every course includes who builds these tools and what they cost, including the data, the low-paid work and the energy behind them, and the free taster spends its first 35 minutes on the bigger picture. The aim is for your team to decide how it wants to use AI, which can include deciding not to use it for some tasks.</p></details></li><li><details><summary><h3>You're not a lawyer. Can you train a law firm?</h3></summary><p>I'm not, and I don't give legal advice. The workshop covers how the tools work, how to check what they give back and what must never be pasted into them, and it sits alongside your firm's own supervision. You get a dated record of who attended.</p></details></li><li><details><summary><h3>Our software supplier, or our professional body, already trains us. What's different?</h3></summary><p>Supplier training covers one product, and professional body sessions are usually for individuals. My workshops train the whole team together on your own tools and templates, and cover the checking and judgement that apply whichever tool you use.</p></details></li><li><details><summary><h3>Which AI tools do you cover?</h3></summary><p>The principles work in whatever tool you use, including ChatGPT, Claude, Gemini and Microsoft Copilot. Where your organisation has already chosen a tool, we practise in that one.</p></details></li><li><details><summary><h3>Some of my team are nervous about AI. Is that a problem?</h3></summary><p>No. In most groups a few people are nervous and a few are keen. Nobody is asked to show their work to the room, and I'd rather hear a worry early than have someone sit quietly through the session.</p></details></li><li><details><summary><h3>Can you work with our IT team and our policies?</h3></summary><p>Yes. I'm happy to talk to IT or compliance beforehand so the workshop matches what's allowed and what's installed.</p></details></li><li><details><summary><h3>How much does it cost?</h3></summary><p>A half-day session is £1,450 for up to 15 people. Prices are per session, not per person, and no VAT is added. See <a href="/pricing/">all prices and the founding-client offer</a>. Every proposal states the full price before you commit to anything.</p></details></li><li><details><summary><h3>Do you deliver in Italian?</h3></summary><p>Yes. Every course can be run in English or Italian, in person or online. There's more in <a href="/it/" lang="it" hreflang="it">Italian</a>.</p></details></li><li><details><summary><h3>Can you adapt the workshop for accessibility needs?</h3></summary><p>Yes. Tell me in advance and I'll adjust: materials sent beforehand, large print, extra breaks, captions online, or anything else that helps.</p></details></li><li><details><summary><h3>Can training providers book you?</h3></summary><p>Yes. I work as an associate trainer or AI subject expert, in English or Italian, including for accredited providers in Italy (<i lang="it">enti di formazione</i>). See <a href="/training-providers/">for training providers</a>.</p></details></li></ul>
   </div>
 </section>
-
-<!-- CONTACT =========================================================== -->
 <section class="sec s-cream contact" id="contact" aria-labelledby="contact-h">
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Get in touch</p>
-      <h2 id="contact-h">Email me about your team</h2>
+      <h2 id="contact-h">Email me about your team, or book a call</h2>
     </div>
     <a class="mail" href="mailto:samanta@capiraistudio.com">samanta@capiraistudio.com</a>
-    <p class="also">You can also write to <a href="mailto:info@capiraistudio.com">info@capiraistudio.com</a>. I reply within 48 hours.</p>
+    <p class="also">I reply within 48 hours. If you'd rather talk, <a href="mailto:samanta@capiraistudio.com?subject=30-minute%20call&body=Hello%20Sam%2C%0A%0AI%27d%20like%20to%20book%20a%2030-minute%20call.%0A%0AOrganisation%3A%0AWhat%20I%27d%20like%20to%20talk%20about%3A%0ATimes%20that%20suit%20me%20in%20the%20next%20two%20weeks%3A%0A">book a 30-minute call</a>.</p>
     <div class="notes">
       <div>
         <h3>It helps to tell me</h3>
@@ -641,145 +291,35 @@ footer .small{color:var(--muted)}
         </ul>
       </div>
       <div>
-        <h3>Newsletter</h3>
-        <p>You can also sign up to my newsletter for taster dates and new courses: <mark class="todo">[NEWSLETTER LINK]</mark></p>
-      </div>
-      <div>
         <h3>Training providers</h3>
-        <p>If you're a training provider looking for an associate trainer or AI subject expert in English or Italian, email me. That includes accredited providers in Italy building funded programmes.</p>
+        <p>If you're a training provider looking for an associate trainer or AI subject expert in English or Italian, see <a href="/training-providers/">my associate profile</a>.</p>
       </div>
     </div>
   </div>
 </section>
-
 </main>
-
 <footer>
   <div class="wrap">
     <nav aria-labelledby="site-map-h" id="site-map">
-      <h2 id="site-map-h">On this page</h2>
-      <ul>
-        <li><a href="#taster">Free taster</a></li>
-        <li><a href="#what">What I do</a></li>
-        <li><a href="#courses">Courses</a></li>
-        <li><a href="#how">How I work</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#questions">Questions</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <h2 id="site-map-h">Site map</h2>
+      <ul><li><a href="/">Home</a></li><li><a href="/courses/">Courses</a></li><li><a href="/taster/">Free taster</a></li><li><a href="/free-course/">Free self-paced course</a></li><li><a href="/automation/">AI workflow automation</a></li><li><a href="/pricing/">Pricing and founding offer</a></li><li><a href="/about/">About</a></li><li><a href="/training-providers/">For training providers</a></li><li><a href="/#questions">Questions</a></li><li><a href="/#contact">Contact</a></li><li><a href="/it/">Italiano</a></li></ul>
     </nav>
     <div>
       <h2>Privacy</h2>
-      <p>This site sets no cookies and runs no tracking. The taster and interest form is hosted by <mark class="todo">[FORM PROVIDER]</mark>, which has its own privacy policy, and I use your answers only to plan sessions and reply to you. You can join my newsletter only by ticking a separate box. If you email me, I use your details only to reply to you.</p>
+      <p>This site sets no cookies and runs no tracking or analytics. For now, you register for a session and book a call by email. <a href="/privacy/">Privacy notice</a>.</p>
     </div>
     <div>
       <h2>Accessibility</h2>
-      <p>This site aims to meet WCAG 2.2 AA. It works with a keyboard, without JavaScript and with animation turned off. If anything gets in your way, please <a href="mailto:samanta@capiraistudio.com?subject=Website%20accessibility">tell me</a>.</p>
+      <p>This site aims to meet WCAG 2.2 AA, and works with a keyboard, without JavaScript and with animation turned off. <a href="/accessibility/">Accessibility statement</a>.</p>
     </div>
     <div>
       <h2>CapirAI Studio</h2>
-      <p>London</p>
-      <p class="small"><i lang="it">capire</i> (verb): to understand</p>
-      <p class="small">© 2026 CapirAI Studio</p>
+      <p>London · <a href="mailto:samanta@capiraistudio.com">samanta@capiraistudio.com</a></p>
+      <p class="small"><i lang="it">capire</i>: to understand</p>
+      <p class="small">© 2026 CapirAI Studio. Courses run from spring 2027, some on request.</p>
     </div>
   </div>
 </footer>
-
-<script>
-(function(){
-var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* ticker pause */
-var tick=document.getElementById('tick'),tbtn=document.getElementById('tickbtn');
-tbtn.addEventListener('click',function(){
-  var p=tick.classList.toggle('paused');
-  tbtn.textContent=p?'Play':'Pause';
-});
-
-/* course chooser: situations are tabs (ARIA tabs pattern, arrow keys move) */
-var tabs=[].slice.call(document.querySelectorAll('.situation'));
-function pick(i,focus){
-  tabs.forEach(function(t,j){
-    var on=j===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;
-    document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
-  });
-  if(focus)tabs[i].focus();
-}
-tabs.forEach(function(t,i){
-  t.addEventListener('click',function(){pick(i)});
-  t.addEventListener('keydown',function(e){
-    var k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
-    if(e.key==='Home')k=-i;if(e.key==='End')k=tabs.length-1-i;
-    if(k!==undefined){e.preventDefault();pick((i+k+tabs.length)%tabs.length,true);}
-  });
-});
-/* a link to #c-policy etc. opens that course */
-function fromHash(){
-  var id=location.hash.slice(1);
-  tabs.forEach(function(t,i){if(t.getAttribute('aria-controls')===id)pick(i);});
-}
-fromHash();window.addEventListener('hashchange',fromHash);
-
-/* particle hero (lifted from the current site; mint only) */
-if(!reduce){
-  var cv=document.getElementById('stage'),ctx=cv.getContext('2d');
-  var W,H,dpr,particles=[],targets=[],mouse={x:-9999,y:-9999};
-  var words=['capire','to understand','CapirAI'],wi=0;
-  var hues=[[53,227,155]],ci=0;
-
-  function size(){
-    dpr=Math.min(window.devicePixelRatio||1,2);
-    W=cv.clientWidth;H=cv.clientHeight;
-    if(!W||!H)return; /* page not laid out yet (e.g. background tab): wait for the next resize */
-    cv.width=W*dpr;cv.height=H*dpr;
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-    build(words[wi]);
-  }
-  function build(word){
-    var off=document.createElement('canvas');
-    off.width=W;off.height=H;
-    var o=off.getContext('2d');
-    var fs=Math.min(W/(word.length*0.56),H*0.42);
-    o.fillStyle='#fff';
-    o.font='700 '+fs+'px "Instrument Sans", sans-serif';
-    o.textAlign='center';o.textBaseline='middle';
-    o.fillText(word,W/2,H*0.44);
-    var data=o.getImageData(0,0,W,H).data;
-    var gap=Math.max(4,Math.round(W/260));
-    targets=[];
-    for(var y=0;y<H;y+=gap){for(var x=0;x<W;x+=gap){
-      if(data[(y*W+x)*4+3]>128){targets.push({x:x,y:y});}
-    }}
-    while(particles.length<targets.length){
-      particles.push({x:Math.random()*W,y:Math.random()*H,vx:0,vy:0,tx:0,ty:0,s:Math.random()*1.1+0.5});
-    }
-    particles.length=targets.length;
-    for(var i=0;i<particles.length;i++){particles[i].tx=targets[i].x;particles[i].ty=targets[i].y;}
-  }
-  function frame(){
-    ctx.clearRect(0,0,W,H);
-    var c=hues[ci];
-    for(var i=0;i<particles.length;i++){
-      var p=particles[i];
-      p.vx+=(p.tx-p.x)*0.012;p.vy+=(p.ty-p.y)*0.012;
-      var mx=p.x-mouse.x,my=p.y-mouse.y,d2=mx*mx+my*my;
-      if(d2<12000){var f=(12000-d2)/12000,d=Math.sqrt(d2)||1;p.vx+=(mx/d)*f*4.2;p.vy+=(my/d)*f*4.2;}
-      p.vx*=0.86;p.vy*=0.86;p.x+=p.vx;p.y+=p.vy;
-      var sp=Math.min(Math.abs(p.vx)+Math.abs(p.vy),6)/6;
-      ctx.fillStyle='rgba('+Math.round(c[0]+(255-c[0])*sp)+','+Math.round(c[1]+(255-c[1])*sp)+','+Math.round(c[2]+(255-c[2])*sp)+',0.92)';
-      ctx.fillRect(p.x,p.y,p.s,p.s);
-    }
-    requestAnimationFrame(frame);
-  }
-  cv.addEventListener('pointermove',function(e){
-    var r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;
-  });
-  cv.addEventListener('pointerleave',function(){mouse.x=-9999;mouse.y=-9999;});
-  window.addEventListener('resize',function(){clearTimeout(window.__rz);window.__rz=setTimeout(size,180);});
-  (document.fonts&&document.fonts.load?document.fonts.load('700 40px "Instrument Sans"'):Promise.resolve()).then(size,size);frame();
-  setInterval(function(){wi=(wi+1)%words.length;ci=(ci+1)%hues.length;if(W&&H)build(words[wi]);},4200);
-}
-})();
-</script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
