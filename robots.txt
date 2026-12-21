@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://capiraistudio.com/sitemap.xml
